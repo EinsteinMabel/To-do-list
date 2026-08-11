@@ -1,0 +1,80 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: rgb(0, 0, 0);
+}
+
+.container{
+    background-color: white;
+    height: 70vh;
+    width: 90vw;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 10pt;
+    box-shadow: 3px 3px 13px rgba(255, 255, 255, 0.714);
+}
+
+.container > span{
+    width: 90vw;
+    height: 70vh;
+    border-radius: 10pt;
+}
+
+.container > span > div{
+    margin: 80px 0 0 0;
+    padding: 0 0 0 5%;
+    text-align: left;
+}
+
+.container > span > div + div{
+    margin-bottom: 20px;
+}
+
+.container > span > div > p{
+    text-align: left;
+    padding-left: 10px;
+    padding-bottom: 6px;
+    font-weight: bold;
+}
+
+.container > span > div > input{
+    width: 90%;
+    height: 50px;
+    margin-left: 2px;
+    padding-left: 4px;
+    border: 1px solid black;
+    border-radius: 8px;
+}
+
+.container > span > div + div > input{
+    background-color: rgba(238, 237, 237, 0.911);
+}
+
+.container > span > span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container > span > span > input{
+    padding: 12px;
+    width: 190px;
+    cursor: pointer;
+    color: rgb(5, 136, 243);
+    font-weight: bold;
+    background-color: black;
+    border: none;
+    border-radius: 25px;
+    box-shadow: none;
+    transition: .8s ease-in-out;
+}
+
+.container > span > span > input:hover{
+    transform: rotateY(15deg);
+}

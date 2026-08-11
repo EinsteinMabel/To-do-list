@@ -1,0 +1,338 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    height: 100vh;
+    background-color: black;
+}
+.menu{
+    max-width: 100%;
+    height: 280px;
+}
+
+.menu > .title-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 50px 0 50px;
+}
+
+.menu > .title-container > h1{
+    color: white;
+    text-align: center;
+    font-size: 64px;
+    font-weight: bold;
+    text-shadow: 1px 1px 3px rgba(248, 181, 55, 0.5);
+}
+
+.menu > menu > ol{
+    padding: 0 0px 0 50px;
+    margin-top: 55px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 50px;
+    list-style: none;
+    cursor: pointer;
+}
+
+.menu > menu > ol li,a{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.479);
+}
+
+.menu > menu > ol > a{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4px;
+}
+
+.menu > menu > ol > a > .black-icon{
+    filter: invert();
+}
+
+.menu > menu > ol li:hover{
+    color: rgb(255, 166, 0);
+}
+
+.seektask{
+    margin: 20px;
+    display: flex;
+    /* justify-content: end; */
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.seektask > .filter{
+    height: 38px;
+    width: 130px;
+    border-radius: 30px;
+}
+
+.seektask > .filter > select{
+    height: 38px;
+    width: 130px;
+    color: white;
+    padding: 0 0 0 25px;
+    border-radius: 30px;
+    border: 2.5px solid rgb(143, 93, 2);
+    cursor: pointer;
+    font-size: 18px;
+    background: rgb(255, 166, 0) url('../Pictures/explore_32dp_000000_FILL0_wght400_GRAD0_opsz40.png') left no-repeat;
+    background-size: 24px;
+    transition: .4s ease-in-out;
+}
+
+.seektask > .filter > select:hover{
+    color: rgba(255, 255, 255, 0.733);
+}
+
+.seektask > .filter > select:focus{
+    border: none;
+    border-radius: 0;
+}
+
+.seektask > .filter > select:invalid{
+    border-radius: 30px;
+    border: 2.5px solid rgb(143, 93, 2);
+}
+
+.seektask > search > input{
+    height: 38px;
+    width: 300px;
+    color: white;
+    padding: 0 0 0 30px;
+    border: none;
+    border-radius: 30px;
+    background: rgba(95, 95, 95, 0.315) url('../Pictures/search_24dp_000000_FILL0_wght400_GRAD0_opsz24.png') left no-repeat;
+}
+
+.cards-container{
+    color: white;
+    margin-top: 100px;
+    /* background-color: rgba(255, 68, 0, 0.692); */
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+}
+
+.cards-container > .cards-grid-container{
+    display: grid;
+    width: 60%;
+    grid-template-columns: repeat(auto-fill, 250px);
+    grid-template-rows: repeat(1, 280px);
+    row-gap: 20px;
+    column-gap: 20px;
+    /* border: 3px solid rgb(68, 19, 1); esta borda serve somente para testes */
+}
+
+.cards-container > .cards-grid-container > .cards{
+    margin-left: 20px;
+    border: 2px solid rgba(156, 102, 2, 0.87);
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 3px 3px 12px rgba(248, 181, 55, 0.5);
+}
+
+.cards-container > .cards-grid-container > .cards > span > h1{
+    margin-top: 10px;
+    margin-bottom: 5px; /*Este e o margin top do bloco a seguir devem sair*/
+    text-align: center;
+    font-size: 36px;
+    font-weight: bold;
+    text-shadow: 0 2px 2px rgba(255, 255, 255, 0.39);
+}
+
+.cards-container > .cards-grid-container > .cards > span > .icon-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.cards-container > .cards-grid-container > .cards > span > .icon-card > img{
+    height: 24px;
+    width: 24px;
+    padding: 5px;
+    border: 1px solid white;
+    border-radius: 100%;
+}
+
+.cards-container > .cards-grid-container > .cards > span > .icon-card > .border-line{
+    height: 24px;
+    width: 24px;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+    border-radius: 100%;
+}
+
+.dark-image{
+    filter: invert();
+}
+
+.cards-container > .cards-grid-container > .cards > .description{
+    color: rgba(248, 181, 55, 0.5);
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.cards-container > .cards-grid-container > .cards > .button{
+    padding: 20px;
+    text-align: center;
+}
+
+.cards-container > .cards-grid-container > .cards > .button > a{
+    color: white;
+    padding: 10px 40px 10px 40px;
+    border: 1px solid rgb(197, 129, 2);
+    border-radius: 20px;
+    transition: .5s ease-in-out;
+}
+
+.cards-container > .cards-grid-container > .cards > .button > a:hover{
+    background-color: rgba(197, 129, 2, 0.623);
+}
+
+.cards-container > .cards-grid-container > .cards > .button > a:active{
+    background-color: rgba(197, 129, 2);
+}
+
+.content-container{
+    display: flex;
+    margin-top: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.content-container > .about-me{
+    width: 90%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid white;
+    border-radius: 20px;
+    /* box-shadow: 2px 2px 12px rgba(255, 255, 255, 0.384);
+    background-color: rgba(245, 222, 179, 0.616); */
+}
+
+.content-container > .about-me > .primordial-text{
+    width: 58%;
+    max-height: 100%;
+}
+
+.content-container > .about-me > .primordial-text > h1{
+    text-align: center;
+    color: rgb(255, 166, 0);
+    font-size: 48px;
+    font-style: italic;
+    font-weight: 700;
+}
+
+.content-container > .about-me > .primordial-text > p{
+    text-align: justify;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.content-container > .about-me > .primordial-text > p > strong{
+    color: rgba(255, 166, 0, 0.747);
+}
+
+.content-container > .about-me > .image{
+    width: 40%;
+    height: 450px;
+    border: none;
+    max-width: 100%;
+    cursor: pointer;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.493);
+}
+
+.content-container > .about-me > img{
+    width: 40%;
+    height: 450px;
+    border: none;
+    max-width: 100%;
+    border-radius: 20px;
+}
+
+.content-container > .about-me-copy{
+    width: 90%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.content-container > .about-me-copy > .secondary-text > h1{
+    text-align: center;
+    color: rgb(255, 166, 0);
+    font-size: 48px;
+    font-style: italic;
+    font-weight: 700;
+}
+
+.content-container > .about-me-copy > .secondary-text > p{
+    text-align: justify;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.content-container > .faq{
+    background-color: rgba(0, 0, 0, 0.514);
+    width: 700px;
+    margin: auto;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 100px;
+    box-shadow: 5px 5px 12px rgba(255, 255, 255, 0.356);
+}
+
+.content-container > .faq > h1{
+    text-align: center;
+    color: rgb(255, 166, 0);
+    margin-bottom: 10px;
+}
+
+.content-container > .faq > .faq-box{
+    height: 35px;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    transition: .4s ease-in-out;
+    border: 2px solid rgb(197, 129, 2);
+}
+
+.content-container > .faq > .faq-box > h1{
+    color: white;
+    padding: 0 0 10px 10px;
+}
+
+.content-container > .faq > .faq-box > p{
+    color: white;
+    display: flex;
+    line-height: 20px;
+    text-indent: 10px;
+    text-align: justify;
+}
+
+.content-container > .faq > .faq-box:hover{
+    height: 220px;
+    border-left: 4px solid white;
+}

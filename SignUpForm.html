@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-ao">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Styles/SignUpForm.css">
+    <link rel="stylesheet" href="Styles/Media-Queries.css">
+    <title>Criar conta</title>
+</head>
+<body>
+    <div class="container">
+
+        <div id="img">
+            <section>
+                <div class="content">
+                    <h1>Olá,<br>seja bem vindo!</h1>
+                    <p><h3>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis ad similique veritatis dolores.</h3></p>
+                </div>
+            </section>
+        </div>
+
+        <div id="subContainer">
+        
+            <div id="box0">
+                <p>NOME DE USUÁRIO</p>
+                <input type="text" placeholder="ex: Einstein Mabel" autocorrect="on" autocomplete="username" id="Username">
+            </div>
+
+            <span id="subSeparator">    
+                <div id="gender">
+                    <p>SEXO</p>
+                    <input type="radio" name="setGender" id="male" checked >
+                    <label for="male" >Masculino</label>
+                    <input type="radio" name="setGender" id="female" >
+                    <label for="female">Femenino</label>
+                </div>
+
+                <div>
+                    <p>DATA DE NASCIMENTO</p>
+                    <input type="date" id="date" autocorrect="on" id="Userdate">
+                </div>
+            </span>
+        
+
+            <div id="box1">
+                <p>NÚMERO DE TELEFONE</p>
+                <input type="tel" placeholder="ex: +244 ### ### #30" autocorrect="on" id="Usertel">
+            </div>
+
+            <div id="box2">
+                <p>E-MAIL</p>
+                <input type="email" placeholder="ex: einsteinmabel59@gmail.com" autocorrect="on" id="Usermail" onclick="setUserInfo()">
+            </div>
+
+            <div id="box3">
+                <p>SENHA</p>
+                <div class="input-senha">
+                    <input type="password" placeholder="ex: ********" id="Userpassword">
+                    <span class="toggle-senha" onclick="mostrarSenha()"> <img src="Pictures/visibility_32dp_000000_FILL0_wght400_GRAD0_opsz40.png" alt="Eyes icon" id="eyes-icon"> </span>
+                </div>
+            </div>
+
+            <div id="box4">
+                <div id="container-remember">
+                    <input type="checkbox" id="remember" onclick="getUserInfo()"> Lembra-te de mim
+                </div>
+                <a href="#">Avançar</a>
+            </div>
+        </div>
+
+    </form>
+
+    <script>
+        // defining variables I'll use while I work on this project
+        const Username = document.getElementById('Username')
+        const Usergen = document.getElementsByName('Gender')
+        const Userdate = document.getElementById('Userdate')
+        const Userphonenum = document.getElementById('Usertel')
+        const Usermail = document.getElementById('Usermail')
+        const Userpassword = document.getElementById('Userpassword')
+        const Userprofession = document.getElementById('Userprof')
+        const Userpicture = document.getElementById('Userpic')
+        const form = document.querySelector('form')
+        
+        const User = {
+            name: '',
+            gen: '',
+            date: '',
+            prof: '',
+            phoneNum: '',
+            email: '',
+            password: '',
+            pic: ''
+        }
+
+        // Creating functions
+        function setUserInfo(){
+            User.name = Username.value
+        }
+
+        function getUserInfo(){
+            // e.preventDefault()
+            alert(Usergen.id)
+            console.log(User.name + " do genero " + User.gen + ", nascido(a) em " + User.date + ", portador do Nª Tel " + User.phoneNum + " e email " + User.email + ", trabalha como " + User.prof + " foi cadastrado com a senha " + User.pic)
+        }
+
+        function mostrarSenha(){
+            const input = document.getElementById('Userpassword')
+            const span = document.querySelector('.toggle-senha')
+            const icone = document.getElementById('eyes-icon')
+            if (input.type === 'password') {
+                input.type = "text"
+                icone.src = "Pictures/visibility_off_32dp_000000_FILL0_wght400_GRAD0_opsz40.png"
+                icone.alt = "visibility off icon"
+            } else{
+                input.type = "password"
+                icone.alt = "visibility on icon"
+                icone.src = "Pictures/visibility_32dp_000000_FILL0_wght400_GRAD0_opsz40.png"
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+@media screen and (min-width: 360px) and (max-width: 768px) {   /*Tamanho de tela adaptado à smartphone e tablet*/
+    .menu{
+        height: 250px;
+    }
+
+    .menu > menu > ol{
+        margin-top: 15px;
+        gap: 20px;
+        padding: 0;
+        justify-content: center;
+    }
+
+    .seektask{
+        margin-top: 25px;
+    }
+
+    .seektask > search > input{
+        width: 200px;
+    }
+
+    .seektask > .filter{
+        border-radius: 0;
+    }
+
+    .seektask > .filter > select{  
+        color: rgb(255, 166, 0);
+        border-radius: 0;
+        border: none;
+        background: none;
+    }
+
+    .cards-container > .cards-grid-container{
+        column-gap: 0;
+        grid-template-columns: repeat(auto-fill, 100%);
+    }
+
+    .cards-container > .cards-grid-container > .cards{
+        margin-left: 0;
+    }
+
+    .content-container > .about-me{
+        flex-flow: column;
+    }
+
+    .content-container > .about-me > .image{
+        width: 100%;
+        height: 350px;
+        margin-bottom: 20px;
+    }
+
+    .content-container > .about-me > .primordial-text{
+        width: 100%;
+    }
+
+}
+
+@media screen and (min-width: 360px) and (max-width: 412px) {   /*Tamanho de tela adaptado à smartphone*/
+    .menu{
+        height: 100px;
+    }
+    
+    .menu > .title-container > .logo{
+      display: none;  
+    }
+    
+    .menu > .title-container{
+        margin: 0px 10px 0 10px;
+        justify-content: center;
+    }
+
+    .menu > .title-container > h1{
+        margin-top: 25px;
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+
+    .menu > menu > ol > a > img{
+        display: none;
+    }
+
+    .seektask > search > input{
+        width: 120px;
+    }
+
+}
+
+@media screen and (min-width: 768px) and (max-width: 1114px){    /*Tamanho de tela adaptado à Tablet*/
+    .menu > .title-container > h1{
+        font-size: 2.2rem;
+    }
+    
+    .menu > menu > ol{
+        margin-top: 15px;
+        justify-content: center;
+    }
+
+    .menu > .title-container > .logo{
+      width: 150px;
+      height: 130px;  
+    }
+
+    .cards-container > .cards-grid-container{
+        column-gap: 0;
+        grid-template-columns: repeat(auto-fill, 100%);
+    }
+
+    .cards-container > .cards-grid-container > .cards{
+        margin-left: 0;
+    }
+}
